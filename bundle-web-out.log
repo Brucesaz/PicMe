@@ -1,0 +1,474 @@
+$ /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/node_modules/.bin/metafox build:process --type=web --profile=release
+{
+  _: [ 'build:process' ],
+  type: 'web',
+  profile: 'release',
+  '$0': 'node_modules/.bin/metafox'
+}
+
+
+************************************************************
+PROCESS BUILD APP
+************************************************************
+MFOX_BUILD_TYPE= web
+MFOX_BUILD_PROFILE= release
+
+
+************************************************************
+UPDATE BUNDLE SETTING web
+************************************************************
+wsPath: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend
+publicPath: /
+wsNodeModules: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/node_modules
+wsPackages: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/packages
+dotenv: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/.env.release
+appPath: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app
+appBuild: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/dist
+appPublic: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/public
+appHtml: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/public/index.ejs.html
+appIndexJs: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/src/index.tsx
+appPackageJson: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/package.json
+appSettingJson: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/releases.json
+proxyJson: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/proxy.json
+appSrc: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/src
+appTsConfig: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/tsconfig.json
+appJsConfig: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/jsconfig.json
+yarnLockFile: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/yarn.lock
+testsSetup: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/src/setupTests.js
+proxySetup: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/src/setupProxy.js
+appNodeModules: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/node_modules
+swSrc: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/src/service-worker.js
+publicUrlOrPath: /
+moduleFileExtensions: [web.mjs, mjs, web.js, js, web.ts, ts, web.tsx, tsx, json, web.jsx, jsx]
+Proxy file: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/proxy.json
+Env file: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/.env.release
+Setting file: /home/actions/runner1/_work/metafox-releases/metafox-releases/source/frontend/app/releases.json
+Analyzing @metafox/framework
+Analyzing @metafox/local-store
+Analyzing @metafox/cookie
+Analyzing @metafox/toast
+Analyzing @metafox/json2yup
+Analyzing @metafox/constants
+Analyzing @metafox/dialog
+Analyzing @metafox/form
+Analyzing @metafox/form-elements
+Analyzing @metafox/html-viewer
+Analyzing @metafox/intl
+Analyzing @metafox/ui
+Analyzing @metafox/jsx
+Analyzing @metafox/layout
+Analyzing @metafox/normalization
+Analyzing @metafox/rest-client
+Analyzing @metafox/route
+Analyzing @metafox/theme-default
+Analyzing @metafox/admincp
+Analyzing @metafox/utils
+Analyzing @metafox/echo
+Analyzing @metafox/lexical
+Analyzing @metafox/core
+Analyzing @metafox/app
+Analyzing @metafox/user
+Analyzing @metafox/storage
+Analyzing @metafox/report
+Analyzing @metafox/notification
+Analyzing @metafox/static-page
+Analyzing @metafox/poll
+Analyzing @metafox/pages
+Analyzing @metafox/payment
+Analyzing @metafox/photo
+Analyzing @metafox/membership
+Analyzing @metafox/saved
+Analyzing @metafox/search
+Analyzing @metafox/sticker
+Analyzing @metafox/like
+Analyzing @metafox/reaction
+Analyzing @metafox/group
+Analyzing @metafox/friend
+Analyzing @metafox/forum
+Analyzing @metafox/event
+Analyzing @metafox/comment
+Analyzing @metafox/blog
+Analyzing @metafox/bgstatus
+Analyzing @metafox/announcement
+Analyzing @metafox/feed
+Analyzing @metafox/share
+Analyzing @metafox/emoji
+Analyzing @metafox/activity-point
+Analyzing @metafox/subscription
+Analyzing @metafox/video
+Analyzing @metafox/marketplace
+Analyzing @metafox/quiz
+Analyzing @metafox/chat
+Analyzing @metafox/music
+Analyzing @metafox/advertise
+Analyzing @metafox/applepay
+Analyzing @metafox/googlepay
+Analyzing @metafox/emoney
+Analyzing @metafox/invite
+Analyzing @metafox/site-background
+Updated ./app/src/bundle-web/blockFeatures.ts
+Updated ./scripts/pages.map.json
+Updated ./app/src/bundle-web/config.tsx
+Updated ./app/src/bundle-web/messages.json
+Updated ./app/src/bundle-web/theme.a0.views.tsx
+Analyzing @metafox/theme-default
+Updated .
+Updated .
+Updated .
+Updated .
+Updated .
+Updated .
+Updated .
+Updated .
+Updated .n
+Updated ./app/src/bundle-web/theme.a0.tsx
+Updated ./app/src/bundle-web/style.a0.theme.a0.tsx
+Updated ./app/src/bundle-web/style.a1.theme.a0.tsx
+Updated ./app/src/bundle-web/style.a2.theme.a0.tsx
+Updated ./app/src/bundle-web/style.a3.theme.a0.tsx
+Updated ./app/src/bundle-web/style.a4.theme.a0.tsx
+Updated ./app/src/bundle-web/style.a5.theme.a0.tsx
+Updated ./app/src/bundle-web/style.admincp.theme.admincp.tsx
+Updated ./app/src/bundle-web/theme.style.editor.tsx
+Updated ./app/src/bundle-web/blockInfo.tsx
+Updated ./app/src/bundle-web/message.tsx
+Updated ./app/src/bundle-web/routes.tsx
+Updated ./app/src/bundle-web/views.tsx
+Updated ./app/src/bundle-web/services.tsx
+Updated ./app/src/bundle-web/mockServices.tsx
+Updated ./app/src/bundle-web/produce.tsx
+Updated ./app/src/bundle-web/settings.tsx
+Updated build settings in 3.779 seconds
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Waiting for webpack bundle ...
+
+
+************************************************************
+WEBPACK BUILD SETTINGS web
+************************************************************
+NODE_ENV: production
+PUBLIC_URL: 
+MFOX_API_URL: /api/v1
+MFOX_SITE_URL: 
+MFOX_ADMINCP_URL: /admincp
+MFOX_BUILD_TYPE: web
+MFOX_LOADING_BG: #2d2d2d
+MFOX_SITE_NAME: MetaFox
+MFOX_SITE_DESCRIPTION: 
+MFOX_SITE_KEYWORDS: 
+MFOX_SITE_TITLE: 
+MFOX_END_HEAD_HTML: 
+MFOX_END_BODY_HTML: 
+MFOX_START_BODY_HTML: 
+MFOX_INIT_BODY_HTML: 
+MFOX_SKIP_FRONT_DEV: false
+MFOX_FAVICON_URL: 
+MFOX_MASK_ICON_URL: 
+MFOX_APPLE_TOUCH_ICON_URL: 
+MFOX_LOCALE: en
+MFOX_LOCALE_SUPPORTS: en
+MFOX_COOKIE_PREFIX: yA0JuFD6n6zkC1
+MFOX_ROUTE_BASE_NAME: 
+MFOX_SITE_THEME: a0:a0
+MFOX_ACTIVE_THEMES: 
+MFOX_ADMINCP_THEME: admincp:admincp
+MFOX_CORE_GOOGLE_GOOGLE_MAP_API_KEY: 
+MFOX_CAPTCHA_RECAPTCHA_V3_SITE_KEY: 
+MFOX_BROADCAST_CONNECTIONS_PUSHER_DRIVER: 
+MFOX_BROADCAST_CONNECTIONS_PUSHER_KEY: 
+MFOX_BROADCAST_CONNECTIONS_PUSHER_OPTIONS_CLUSTER: 
+MFOX_FIREBASE_SENDER_ID: 
+MFOX_FIREBASE_API_KEY: 
+MFOX_FIREBASE_AUTH_DOMAIN: 
+MFOX_FIREBASE_PROJECT_ID: 
+MFOX_FIREBASE_STORAGE_BUCKET: 
+MFOX_FIREBASE_APP_ID: 
+MFOX_MOBILE_GOOGLE_APP_ID: 
+MFOX_MOBILE_APPLE_APP_ID: 
+MFOX_BUILD_AT: Sun, 01 Jun 2025 10:31:53 GMT
+MFOX_PWA_DISPLAY: 
+MFOX_PWA_INSTALL_DESCRIPTION: 
+MFOX_PWA_APP_NAME: 
+MFOX_PWA_APP_DESCRIPTION: 
+MFOX_SITE_THEME_TYPE: auto
+MFOX_SITE_ID: 6
+MFOX_API_KEY: 2
+MFOX_SETTING_JSON: releases.json
+MFOX_BUILD_PROFILE: release
+MFOX_API_SECRET: 738ab5b83c902a7b81860e05811fd5cd65e95f72
+MFOX_ENV_FILE: .env.release
+MFOX_BUILD: true
+MFOX_BUILT_AT: 2025-06-01T10:31:53.759Z
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+<s> [webpack.Progress] 0% 
+
+<s> [webpack.Progress] 1% setup before run
+<s> [webpack.Progress] 1% setup before run NodeEnvironmentPlugin
+<s> [webpack.Progress] 1% setup before run
+<s> [webpack.Progress] 2% setup run
+<s> [webpack.Progress] 2% setup run WebpackManifestPlugin
+<s> [webpack.Progress] 2% setup run
+<s> [webpack.Progress] 4% setup normal module factory
+<s> [webpack.Progress] 4% setup normal module factory
+<s> [webpack.Progress] 5% setup context module factory
+<s> [webpack.Progress] 5% setup context module factory ContextReplacementPlugin
+<s> [webpack.Progress] 5% setup context module factory
+<s> [webpack.Progress] 6% setup before compile
+<s> [webpack.Progress] 6% setup before compile ProgressPlugin
+<s> [webpack.Progress] 6% setup before compile
+<s> [webpack.Progress] 7% setup compile
+<s> [webpack.Progress] 7% setup compile ExternalsPlugin
+<s> [webpack.Progress] 7% setup compile
+<s> [webpack.Progress] 8% setup compilation
+<s> [webpack.Progress] 8% setup compilation mini-css-extract-plugin
+<s> [webpack.Progress] 8% setup compilation ArrayPushCallbackChunkFormatPlugin
+<s> [webpack.Progress] 8% setup compilation JsonpChunkLoadingPlugin
+<s> [webpack.Progress] 8% setup compilation StartupChunkDependenciesPlugin
+<s> [webpack.Progress] 8% setup compilation ImportScriptsChunkLoadingPlugin
+<s> [webpack.Progress] 8% setup compilation FetchCompileWasmPlugin
+<s> [webpack.Progress] 8% setup compilation FetchCompileAsyncWasmPlugin
+<s> [webpack.Progress] 8% setup compilation WorkerPlugin
+<s> [webpack.Progress] 8% setup compilation SplitChunksPlugin
+<s> [webpack.Progress] 8% setup compilation RuntimeChunkPlugin
+<s> [webpack.Progress] 8% setup compilation ResolverCachePlugin
+<s> [webpack.Progress] 8% setup compilation HtmlWebpackPlugin
+<s> [webpack.Progress] 8% setup compilation WebpackManifestPlugin
+<s> [webpack.Progress] 8% setup compilation
+<s> [webpack.Progress] 9% setup compilation
+<s> [webpack.Progress] 9% setup compilation GenerateJsonPlugin
+<s> [webpack.Progress] 9% setup compilation InterpolateHtmlPlugin
+<s> [webpack.Progress] 9% setup compilation ProgressPlugin
+<s> [webpack.Progress] 9% setup compilation mini-css-extract-plugin
+<s> [webpack.Progress] 9% setup compilation DefinePlugin
+<s> [webpack.Progress] 9% setup compilation ProvidePlugin
+<s> [webpack.Progress] 9% setup compilation ChunkPrefetchPreloadPlugin
+<s> [webpack.Progress] 9% setup compilation JavascriptModulesPlugin
+<s> [webpack.Progress] 9% setup compilation JsonModulesPlugin
+<s> [webpack.Progress] 9% setup compilation AssetModulesPlugin
+<s> [webpack.Progress] 9% setup compilation EntryPlugin
+<s> [webpack.Progress] 9% setup compilation RuntimePlugin
+<s> [webpack.Progress] 9% setup compilation InferAsyncModulesPlugin
+<s> [webpack.Progress] 9% setup compilation DataUriPlugin
+<s> [webpack.Progress] 9% setup compilation FileUriPlugin
+<s> [webpack.Progress] 9% setup compilation CompatibilityPlugin
+<s> [webpack.Progress] 9% setup compilation HarmonyModulesPlugin
+<s> [webpack.Progress] 9% setup compilation AMDPlugin
+<s> [webpack.Progress] 9% setup compilation RequireJsStuffPlugin
+<s> [webpack.Progress] 9% setup compilation CommonJsPlugin
+<s> [webpack.Progress] 9% setup compilation LoaderPlugin
+<s> [webpack.Progress] 9% setup compilation LoaderPlugin
+<s> [webpack.Progress] 9% setup compilation NodeStuffPlugin
+<s> [webpack.Progress] 9% setup compilation APIPlugin
+<s> [webpack.Progress] 9% setup compilation ExportsInfoApiPlugin
+<s> [webpack.Progress] 9% setup compilation WebpackIsIncludedPlugin
+<s> [webpack.Progress] 9% setup compilation ConstPlugin
+<s> [webpack.Progress] 9% setup compilation UseStrictPlugin
+<s> [webpack.Progress] 9% setup compilation RequireIncludePlugin
+<s> [webpack.Progress] 9% setup compilation RequireEnsurePlugin
+<s> [webpack.Progress] 9% setup compilation RequireContextPlugin
+<s> [webpack.Progress] 9% setup compilation ImportPlugin
+<s> [webpack.Progress] 9% setup compilation ImportMetaContextPlugin
+<s> [webpack.Progress] 9% setup compilation SystemPlugin
+<s> [webpack.Progress] 9% setup compilation ImportMetaPlugin
+<s> [webpack.Progress] 9% setup compilation URLPlugin
+<s> [webpack.Progress] 9% setup compilation DefaultStatsFactoryPlugin
+<s> [webpack.Progress] 9% setup compilation DefaultStatsPresetPlugin
+<s> [webpack.Progress] 9% setup compilation DefaultStatsPrinterPlugin
+<s> [webpack.Progress] 9% setup compilation JavascriptMetaInfoPlugin
+<s> [webpack.Progress] 9% setup compilation EnsureChunkConditionsPlugin
+<s> [webpack.Progress] 9% setup compilation RemoveParentModulesPlugin
+<s> [webpack.Progress] 9% setup compilation RemoveEmptyChunksPlugin
+<s> [webpack.Progress] 9% setup compilation FlagIncludedChunksPlugin
+<s> [webpack.Progress] 9% setup compilation SideEffectsFlagPlugin
+<s> [webpack.Progress] 9% setup compilation FlagDependencyExportsPlugin
+<s> [webpack.Progress] 9% setup compilation FlagDependencyUsagePlugin
+<s> [webpack.Progress] 9% setup compilation InnerGraphPlugin
+<s> [webpack.Progress] 9% setup compilation MangleExportsPlugin
+<s> [webpack.Progress] 9% setup compilation ModuleConcatenationPlugin
+<s> [webpack.Progress] 9% setup compilation RealContentHashPlugin
+<s> [webpack.Progress] 9% setup compilation WasmFinalizeExportsPlugin
+<s> [webpack.Progress] 9% setup compilation DeterministicModuleIdsPlugin
+<s> [webpack.Progress] 9% setup compilation NamedChunkIdsPlugin
+<s> [webpack.Progress] 9% setup compilation TerserPlugin
+<s> [webpack.Progress] 9% setup compilation TemplatedPathPlugin
+<s> [webpack.Progress] 9% setup compilation RecordIdsPlugin
+<s> [webpack.Progress] 9% setup compilation WarnCaseSensitiveModulesPlugin
+<s> [webpack.Progress] 9% setup compilation WebpackManifestPlugin
+<s> [webpack.Progress] 9% setup compilation
+<s> [webpack.Progress] 10% building
+<s> [webpack.Progress] 10% building 0/0 modules
+<s> [webpack.Progress] 10% building import loader ./node_modules/swc-loader/src/index.js
+<s> [webpack.Progress] 10% building 0/1 modules
+<s> [webpack.Progress] 10% building 0/1 modules
+<s> [webpack.Progress] 10% building 11/38 modules
+<s> [webpack.Progress] 10% building 11/141 modules
+<s> [webpack.Progress] 10% building 11/633 modules
+<s> [webpack.Progress] 10% building 11/1213 modules
+<s> [webpack.Progress] 10% building 11/1674 modules
+<s> [webpack.Progress] 10% building 11/1700 modules
+<s> [webpack.Progress] 10% building 54/2083 modules
+<s> [webpack.Progress] 10% building 62/2161 modules
+<s> [webpack.Progress] 12% building 183/2251 modules
+<s> [webpack.Progress] 12% building 231/2296 modules
+<s> [webpack.Progress] 12% building 254/2352 modules
+<s> [webpack.Progress] 13% building 308/2470 modules
+<s> [webpack.Progress] 14% building 383/2597 modules
+<s> [webpack.Progress] 15% building 460/2717 modules
+<s> [webpack.Progress] 15% building 522/2828 modules
+<s> [webpack.Progress] 17% building 657/3268 modules
+<s> [webpack.Progress] 18% building import loader ./node_modules/mini-css-extract-plugin/dist/loader.js
+<s> [webpack.Progress] 18% building import loader ./node_modules/css-loader/dist/cjs.js
+<s> [webpack.Progress] 18% building import loader ./node_modules/postcss-loader/dist/cjs.js
+<s> [webpack.Progress] 18% building 801/3356 modules
+<s> [webpack.Progress] 19% building import loader ./node_modules/@svgr/webpack/dist/index.js
+<s> [webpack.Progress] 19% building 906/3396 modules
+<s> [webpack.Progress] 21% building 1032/3514 modules
+<s> [webpack.Progress] 22% building 1153/3554 modules
+<s> [webpack.Progress] 24% building 1300/3622 modules
+<s> [webpack.Progress] 25% building 1389/3686 modules
+<s> [webpack.Progress] 25% building 1426/3787 modules
+<s> [webpack.Progress] 25% building 1440/3884 modules
+<s> [webpack.Progress] 28% building 1676/4102 modules
+<s> [webpack.Progress] 31% building 1991/4277 modules
+<s> [webpack.Progress] 34% building 2237/4457 modules
+<s> [webpack.Progress] 39% building 2716/4765 modules
+<s> [webpack.Progress] 42% building 2971/4948 modules
+<s> [webpack.Progress] 47% building 3500/5150 modules
+<s> [webpack.Progress] 50% building 3879/5259 modules
+<s> [webpack.Progress] 52% building 4237/5429 modules
+<s> [webpack.Progress] 53% building import loader ./node_modules/file-loader/dist/cjs.js
+<s> [webpack.Progress] 53% building 4305/5503 modules
+<s> [webpack.Progress] 53% building import loader ./node_modules/url-loader/dist/cjs.js
+<s> [webpack.Progress] 53% building 4399/5602 modules
+<s> [webpack.Progress] 55% building 4741/5766 modules
+<s> [webpack.Progress] 56% building 5099/6023 modules
+<s> [webpack.Progress] 60% building 5879/6375 modules
+<s> [webpack.Progress] 65% building 6457/6457 modules
+<s> [webpack.Progress] 65% building
+<s> [webpack.Progress] 69% building finish
+<s> [webpack.Progress] 69% building finish
+<s> [webpack.Progress] 70% sealing finish module graph
+<s> [webpack.Progress] 70% sealing finish module graph ResolverCachePlugin
+<s> [webpack.Progress] 70% sealing finish module graph InferAsyncModulesPlugin
+<s> [webpack.Progress] 70% sealing finish module graph FlagDependencyExportsPlugin
+<s> [webpack.Progress] 70% sealing finish module graph InnerGraphPlugin
+<s> [webpack.Progress] 70% sealing finish module graph WasmFinalizeExportsPlugin
+<s> [webpack.Progress] 70% sealing finish module graph
+<s> [webpack.Progress] 70% sealing plugins
+<s> [webpack.Progress] 70% sealing plugins WarnCaseSensitiveModulesPlugin
+<s> [webpack.Progress] 70% sealing plugins
+<s> [webpack.Progress] 71% sealing dependencies optimization
+<s> [webpack.Progress] 71% sealing dependencies optimization SideEffectsFlagPlugin
+<s> [webpack.Progress] 71% sealing dependencies optimization FlagDependencyUsagePlugin
+<s> [webpack.Progress] 71% sealing dependencies optimization
+<s> [webpack.Progress] 71% sealing after dependencies optimization
+<s> [webpack.Progress] 71% sealing after dependencies optimization
+<s> [webpack.Progress] 72% sealing chunk graph
+<s> [webpack.Progress] 72% sealing chunk graph
+<s> [webpack.Progress] 73% sealing after chunk graph
+<s> [webpack.Progress] 73% sealing after chunk graph
+<s> [webpack.Progress] 73% sealing optimizing
+<s> [webpack.Progress] 73% sealing optimizing
+<s> [webpack.Progress] 74% sealing module optimization
+<s> [webpack.Progress] 74% sealing module optimization
+<s> [webpack.Progress] 75% sealing after module optimization
+<s> [webpack.Progress] 75% sealing after module optimization
+<s> [webpack.Progress] 75% sealing chunk optimization
+<s> [webpack.Progress] 75% sealing chunk optimization EnsureChunkConditionsPlugin
+<s> [webpack.Progress] 75% sealing chunk optimization RemoveParentModulesPlugin
+<s> [webpack.Progress] 75% sealing chunk optimization RemoveEmptyChunksPlugin
+<s> [webpack.Progress] 75% sealing chunk optimization SplitChunksPlugin
+<s> [webpack.Progress] 75% sealing chunk optimization RemoveEmptyChunksPlugin
+<s> [webpack.Progress] 75% sealing chunk optimization
+<s> [webpack.Progress] 76% sealing after chunk optimization
+<s> [webpack.Progress] 76% sealing after chunk optimization
+<s> [webpack.Progress] 77% sealing module and chunk tree optimization
+<s> [webpack.Progress] 77% sealing module and chunk tree optimization PersistentChildCompilerSingletonPlugin
+<s> [webpack.Progress] 77% sealing module and chunk tree optimization
+<s> [webpack.Progress] 77% sealing after module and chunk tree optimization
+<s> [webpack.Progress] 77% sealing after module and chunk tree optimization
+<s> [webpack.Progress] 78% sealing chunk modules optimization
+<s> [webpack.Progress] 78% sealing chunk modules optimization ModuleConcatenationPlugin
+<s> [webpack.Progress] 78% sealing chunk modules optimization
+<s> [webpack.Progress] 78% sealing after chunk modules optimization
+<s> [webpack.Progress] 78% sealing after chunk modules optimization
+<s> [webpack.Progress] 79% sealing module reviving
+<s> [webpack.Progress] 79% sealing module reviving RecordIdsPlugin
+<s> [webpack.Progress] 79% sealing module reviving
+<s> [webpack.Progress] 80% sealing before module ids
+<s> [webpack.Progress] 80% sealing before module ids
+<s> [webpack.Progress] 80% sealing module ids
+<s> [webpack.Progress] 80% sealing module ids DeterministicModuleIdsPlugin
+<s> [webpack.Progress] 80% sealing module ids
+<s> [webpack.Progress] 81% sealing module id optimization
+<s> [webpack.Progress] 81% sealing module id optimization
+<s> [webpack.Progress] 82% sealing module id optimization
+<s> [webpack.Progress] 82% sealing module id optimization
+<s> [webpack.Progress] 82% sealing chunk reviving
+<s> [webpack.Progress] 82% sealing chunk reviving RecordIdsPlugin
+<s> [webpack.Progress] 82% sealing chunk reviving
+<s> [webpack.Progress] 83% sealing before chunk ids
+<s> [webpack.Progress] 83% sealing before chunk ids
+<s> [webpack.Progress] 84% sealing chunk ids
+<s> [webpack.Progress] 84% sealing chunk ids NamedChunkIdsPlugin
+<s> [webpack.Progress] 84% sealing chunk ids
+<s> [webpack.Progress] 84% sealing chunk id optimization
+<s> [webpack.Progress] 84% sealing chunk id optimization FlagIncludedChunksPlugin
+<s> [webpack.Progress] 84% sealing chunk id optimization
+<s> [webpack.Progress] 85% sealing after chunk id optimization
+<s> [webpack.Progress] 85% sealing after chunk id optimization
+<s> [webpack.Progress] 86% sealing record modules
+<s> [webpack.Progress] 86% sealing record modules RecordIdsPlugin
+<s> [webpack.Progress] 86% sealing record modules
+<s> [webpack.Progress] 86% sealing record chunks
+<s> [webpack.Progress] 86% sealing record chunks RecordIdsPlugin
+<s> [webpack.Progress] 86% sealing record chunks
+<s> [webpack.Progress] 87% sealing module hashing
+<s> [webpack.Progress] 87% sealing module hashing
+<s> [webpack.Progress] 87% sealing code generation
+<s> [webpack.Progress] 87% sealing code generation
+<s> [webpack.Progress] 88% sealing runtime requirements
+<s> [webpack.Progress] 88% sealing runtime requirements
+<s> [webpack.Progress] 89% sealing hashing
+<s> [webpack.Progress] 89% sealing hashing
+<s> [webpack.Progress] 89% sealing after hashing
+<s> [webpack.Progress] 89% sealing after hashing
+<s> [webpack.Progress] 90% sealing record hash
+<s> [webpack.Progress] 90% sealing record hash
+<s> [webpack.Progress] 91% sealing module assets processing
+<s> [webpack.Progress] 91% sealing module assets processing
+<s> [webpack.Progress] 91% sealing chunk assets processing
+<s> [webpack.Progress] 91% sealing chunk assets processing
+<s> [webpack.Progress] 92% sealing asset processing
+<s> [webpack.Progress] 92% sealing asset processing GenerateJsonPlugin
+<s> [webpack.Progress] 92% sealing asset processing PersistentChildCompilerSingletonPlugin
+<s> [webpack.Progress] 92% sealing asset processing TerserPlugin
+<s> [webpack.Progress] 92% sealing asset processing HtmlWebpackPlugin
+<s> [webpack.Progress] 92% sealing asset processing RealContentHashPlugin
+<s> [webpack.Progress] 92% sealing asset processing WebpackManifestPlugin
+<s> [webpack.Progress] 92% sealing asset processing
+<s> [webpack.Progress] 93% sealing after asset optimization
+<s> [webpack.Progress] 93% sealing after asset optimization
+<s> [webpack.Progress] 93% sealing recording
+<s> [webpack.Progress] 93% sealing recording
+<s> [webpack.Progress] 94% sealing after seal
+<s> [webpack.Progress] 94% sealing after seal
+<s> [webpack.Progress] 95% emitting emit
+<s> [webpack.Progress] 95% emitting emit
+<s> [webpack.Progress] 98% emitting after emit
+<s> [webpack.Progress] 98% emitting after emit SizeLimitsPlugin
+<s> [webpack.Progress] 98% emitting after emit
+<s> [webpack.Progress] 99% done plugins
+<s> [webpack.Progress] 99% done plugins
+<s> [webpack.Progress] 99% 
+
+<s> [webpack.Progress] 99% cache store build dependencies
+<s> [webpack.Progress] 99% cache store build dependencies
+<s> [webpack.Progress] 99% cache begin idle
+<s> [webpack.Progress] 99% cache begin idle
+<s> [webpack.Progress] 100% 
+
